@@ -188,6 +188,25 @@ p { margin: 0 0 1rem; }
   font-weight: 800;
   margin: 0 0 2rem;
 }
+.feature-group { margin-bottom: 40px; }
+.feature-group:last-child { margin-bottom: 0; }
+/* Per-row color: redefining --accent recolors each group's card borders,
+   heads, and title in one place (icons stay white on the colored head). */
+.feature-group--mint   { --accent: #17C4A8; }
+.feature-group--pink   { --accent: #EC5BA0; }
+.feature-group--purple { --accent: #9B6BE3; }
+.feature-group-head { margin: 0 0 18px; }
+.feature-group-head h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin: 0;
+}
+.feature-group-head p {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 1rem;
+  margin: .2rem 0 0;
+}
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
