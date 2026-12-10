@@ -47,12 +47,16 @@ if (sections.length && 'IntersectionObserver' in window) {
 // Paste each beta video's YouTube URL here. A section's "Watch it on YouTube" link
 // stays hidden until its URL is filled in.
 const VIDEOS = {
-  tell: '',        // 8 · Feed caidal
-  ready: '',       // 1 · Get ready
-  check: '',       // 2 · Check what caidal made
-  navigate: '',    // 15 · Find your way
-  todo: '',        // 16 · One thing at a time
-  visitTodos: '',  // 17 · Ready for the visit
+  prep: '',         // 1 · Get ready
+  check: '',        // 2 · Check what caidal made
+  record: '',       // 3 · Capture the visit
+  takeaways: '',    // 4 · What did the visit mean?
+  mismatch: '',     // 5 · Spot a mismatch, ask the doctor
+  hardMessage: '',  // 7 · The hard message
+  tell: '',         // 8 · Feed caidal
+  navigate: '',     // 15 · Find your way
+  todo: '',         // 16 · One thing at a time
+  visitTodos: '',   // 17 · Ready for the visit
 };
 
 document.querySelectorAll('a.watch[data-video]').forEach(a => {

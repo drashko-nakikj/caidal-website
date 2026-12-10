@@ -218,17 +218,17 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 }
 .section-head .lead, .who .lead { font-size: 1.2rem; font-weight: 400; color: var(--muted); margin: 0; }
 
-/* ─────────────── The loop: Tell · Get ready · Check ─────────────── */
+/* ─────────────── The loop: Prepare · Record · Takeaways · Follow up ─────────────── */
 .steps {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 40px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 72px 56px;
 }
-.step { display: flex; flex-direction: column; gap: 28px; }
-.step .phone { max-width: 260px; }
+.step { display: flex; align-items: flex-start; gap: 32px; }
+.step .phone { flex: none; width: 46%; max-width: 240px; }
 .step-verb {
   display: flex;
   align-items: center;
@@ -274,10 +274,13 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 .ui-chip--green { background: var(--green-wash); color: #1F7A36; }
 .ui-chip--blue { background: var(--blue); color: #fff; }
 .ui-chip--yellow { background: var(--yellow-wash); color: var(--yellow-ink); }
+.ui-chip--teal { background: #E2F4F1; color: #0F7466; }
+.ui-chip--wash { background: var(--wash); color: var(--blue-ink); }
 
 .watch { display: block; font-weight: 700; color: var(--blue-ink); text-decoration: none; }
 .watch:hover { text-decoration: underline; }
 .watch[hidden] { display: none; }
+.watch-links { display: flex; flex-direction: column; gap: 6px; }
 
 /* ─────────────── Between visits ─────────────── */
 .between { background: var(--wash); }
@@ -485,7 +488,7 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 /* ─────────────── Responsive ─────────────── */
 @media (max-width: 980px) {
   .steps { grid-template-columns: 1fr; gap: 64px; }
-  .step { flex-direction: row; align-items: center; gap: 40px; }
+  .step { align-items: center; gap: 40px; }
   .step .phone { flex: none; width: 42%; max-width: 240px; }
   .paper-grid { grid-template-columns: repeat(2, 1fr); }
   .trust-grid { grid-template-columns: 1fr; gap: 28px; }
