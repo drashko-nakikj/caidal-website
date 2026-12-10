@@ -17,12 +17,12 @@ if (toggle && navList) {
 }
 
 // ─────────────── Active-link scroll spy ───────────────
-// Highlights the Mission / Value / Features link for the section in view.
-const sections = ['mission', 'value', 'features']
+// Highlights the nav link for the landing-page section in view.
+const sections = ['top', 'how', 'between', 'makes', 'who', 'trust', 'beta']
   .map(id => document.getElementById(id))
   .filter(Boolean);
 
-const linkFor = id => document.querySelector(`#primary-nav a[href="#${id}"]`);
+const linkFor = id => document.querySelector(`#primary-nav a[href="index.html#${id}"]`);
 
 if (sections.length && 'IntersectionObserver' in window) {
   const observer = new IntersectionObserver((entries) => {
@@ -42,6 +42,28 @@ if (sections.length && 'IntersectionObserver' in window) {
 
   sections.forEach(s => observer.observe(s));
 }
+
+// ─────────────── YouTube links ───────────────
+// Paste each beta video's YouTube URL here. A section's "Watch it on YouTube" link
+// stays hidden until its URL is filled in.
+const VIDEOS = {
+  tell: '',        // 8 · Feed caidal
+  ready: '',       // 1 · Get ready
+  check: '',       // 2 · Check what caidal made
+  navigate: '',    // 15 · Find your way
+  todo: '',        // 16 · One thing at a time
+  visitTodos: '',  // 17 · Ready for the visit
+};
+
+document.querySelectorAll('a.watch[data-video]').forEach(a => {
+  const url = VIDEOS[a.dataset.video];
+  if (url) {
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.hidden = false;
+  }
+});
 
 // ─────────────── Modals ───────────────
 function closeModal(m) {

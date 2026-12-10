@@ -5,15 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Testers — caidal</title>
   <meta name="description" content="Help shape caidal. Join the early testers trying it before anyone else.">
-  <link rel="icon" type="image/png" href="assets/favicon.png?v=2">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html" aria-label="caidal home">
-        <span class="logo-tile"><img src="assets/logo.png" alt="caidal"></span>
+        <img class="brand-mark" src="assets/mark.png" alt="" width="46" height="27">
         <span class="wordmark">caidal</span>
       </a>
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
@@ -21,11 +22,11 @@
       </button>
       <nav>
         <ul id="primary-nav">
-          <li><a href="index.html#mission">Mission</a></li>
-          <li><a href="index.html#value">Value</a></li>
-          <li><a href="index.html#features">Features</a></li>
-          <li><a href="privacy.html">Policy</a></li>
-          <li><a href="testers.html" class="active">Testers</a></li>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="index.html#between">Between visits</a></li>
+          <li><a href="index.html#trust">Trust</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="testers.html" class="nav-cta active">Join the beta</a></li>
         </ul>
       </nav>
     </div>
@@ -39,7 +40,7 @@
 
       <div class="value-item">
         <h3>What testing means.</h3>
-        <p>You'll get an early version of caidal on your iPhone through TestFlight (Apple's official app for trying apps before they launch). It comes preloaded with example visits, so there's something to explore the moment you open it. It's a work in progress, so expect a rough edge here and there — that's exactly the point.</p>
+        <p>You'll get an early version of caidal on your iPhone through TestFlight (Apple's official app for trying apps before they launch). It comes with three example people, Joe, Sarah and Gordon, each with their own visits, so there's something to explore the moment you open it. It's a work in progress, so expect a rough edge here and there — that's exactly the point.</p>
       </div>
 
       <div class="value-item">
@@ -49,7 +50,7 @@
 
       <div class="value-item">
         <h3>What you can count on.</h3>
-        <p>It's free, and always will be for testers. Your data stays yours — you can review or delete anything at any time, and it's never sold or used for ads. There's no commitment: use it a lot, a little, or once. And we read every piece of feedback.</p>
+        <p>It's free, and always will be for testers. Your data stays yours: you can review or delete anything at any time, and it's never sold or used for ads. There's no commitment: use it a lot, a little, or once. And we read every piece of feedback.</p>
       </div>
 
       <div class="value-item">
@@ -67,8 +68,16 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>© 2026 Caidal · caidal.health</p>
+      <div class="footer-brand">
+        <img src="assets/mark.png" alt="" width="38" height="22">
+        <span>caidal</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="privacy.html">Privacy</a>
+        <a href="testers.html">Testers</a>
+      </nav>
       <p class="disclaimer">caidal is a supportive companion, not a medical device. It does not replace professional medical care.</p>
+      <p class="copyright">© 2026 Caidal · caidal.health</p>
     </div>
   </footer>
 
@@ -80,51 +89,54 @@
         <button class="modal-close" data-close aria-label="Close">&times;</button>
       </div>
       <div class="modal-body">
-        <p>Welcome — and thank you for helping test caidal. This takes about 10 minutes, and no tech skills are needed. If you can install an app, you can do this.</p>
-        <p class="muted">You'll need an iPhone (or iPad) on a recent version of iOS. If anything won't install, it's usually because the phone needs a quick update: Settings → General → Software Update.</p>
+        <p>Welcome, and thank you for helping test caidal. Setup takes about 10 minutes, and no tech skills are needed. If you can install an app, you can do this.</p>
+        <p class="muted">You'll need an iPhone on a recent version of iOS. If anything won't install, the phone usually needs a quick update: Settings → General → Software Update.</p>
 
         <h4>1 · Get the app (three steps)</h4>
         <p>caidal isn't in the App Store yet, so we use Apple's official tool for trying apps early, called <strong>TestFlight</strong>. It's made by Apple and completely safe.</p>
         <ul class="step-list">
-          <li><strong>Install TestFlight</strong> — open the App Store, search “TestFlight,” and tap Get (it's free).</li>
-          <li><strong>Accept your invitation</strong> — open the “You're invited to test caidal” email on your iPhone and tap “View in TestFlight,” then Accept.</li>
-          <li><strong>Install caidal</strong> — tap Install. That's it — caidal is now on your home screen.</li>
+          <li><strong>Install TestFlight</strong>: open the App Store, search “TestFlight”, and tap Get (it's free).</li>
+          <li><strong>Accept your invitation</strong>: open the “You're invited to test caidal” email on your iPhone, tap “View in TestFlight”, then Accept.</li>
+          <li><strong>Install caidal</strong>: tap Install. caidal is now on your home screen.</li>
         </ul>
-        <p class="muted">Because it's a test version, caidal may update often. When it does, TestFlight will let you know — just tap Update.</p>
+        <p class="muted">Because it's a test version, caidal may update often. TestFlight lets you know when it does; just tap Update.</p>
 
         <h4>2 · Your first time opening caidal</h4>
         <ul>
-          <li><strong>A quick welcome tour.</strong> The first launch opens with a short intro — what caidal is, how it works, and how it treats your data. It's a few taps, and you can hit “Skip” (top-right) anytime.</li>
-          <li><strong>One thing to accept.</strong> On the privacy screen you'll tick a short <strong>tester consent</strong> — a plain-language “this is an early beta, not medical advice” note. It needs to be checked to continue.</li>
-          <li><strong>Optional boosts.</strong> On the final “You're ready” page you can pull your Apple Health records, add a basic profile, and pick your assistant's model. All optional — a green or orange check shows what you've done.</li>
-          <li><strong>Straight into your first visit.</strong> Tap “Start my first visit” and caidal drops you right into a new visit to try things out. Prefer to look around first? Choose “Skip for now.”</li>
-          <li class="muted">For this beta the welcome tour shows on every launch so you can re-test it — just tap Skip to breeze past.</li>
+          <li><strong>A short welcome.</strong> A few pages on what caidal is and how it treats your data. You can tap <strong>Skip</strong> (top right) any time.</li>
+          <li><strong>One thing to accept.</strong> On the privacy page, tick the short <strong>tester consent</strong>: a plain-language note that this is an early beta and not medical advice. You need it to continue.</li>
+          <li><strong>Your name.</strong> caidal asks what to call you, so it can talk to you properly.</li>
+          <li><strong>Optional extras.</strong> On “Ready to launch” you can bring in your Apple Health records and fill in your profile. Both are optional; a check shows what you've done.</li>
+          <li><strong>Then in.</strong> Tap <strong>Start my first visit</strong> to set one up right away, or <strong>Skip for now</strong> to look around first.</li>
         </ul>
 
-        <h4>3 · Apple Health (totally optional)</h4>
-        <p>caidal can connect to Apple Health to read your clinical records so its answers are more tailored to you. <strong>This is optional — the app works fully without it.</strong> If you'd rather not, just skip that step.</p>
+        <h4>3 · Example people to explore</h4>
+        <p>Next to your own profile, caidal comes with three example people, so there's something to try from the first minute: <strong>Joe</strong> (an adult with a recurring ankle sprain), <strong>Sarah</strong> (a child, age 3) and <strong>Gordon</strong> (age 79). When you open caidal it asks <strong>Who needs help?</strong>; tap a person to switch. You can also switch from your picture at the top left of Catch up.</p>
+        <p class="muted">Their data is made up. Try anything on them; you can't break it.</p>
+
+        <h4>4 · Apple Health (totally optional)</h4>
+        <p>caidal can read your clinical records from Apple Health, so its answers fit you better. <strong>The app works fully without it.</strong> If you'd rather not, just skip that step.</p>
         <ul>
-          <li>If you'd like to try it, tap “Turn On All” (or pick items) when caidal asks, then Allow.</li>
-          <li>caidal only reads what you approve; you can turn it off anytime in Settings → Privacy &amp; Security → Health.</li>
-          <li>On an iPad, Apple Health isn't available — that's normal; everything else still works.</li>
+          <li>To try it, tap “Turn On All” (or pick items) when caidal asks, then Allow.</li>
+          <li>caidal only reads what you approve and never writes anything back. You can turn it off any time in Settings → Privacy &amp; Security → Health.</li>
         </ul>
 
-        <h4>4 · Is your information safe?</h4>
+        <h4>5 · Is your information safe?</h4>
         <ul>
-          <li>Your data lives on your phone; the data you add is synced to our AI provider so the assistant can ground its answers in it — photos only when you send one.</li>
-          <li>It's sent securely to OpenAI, used only to generate your answers — and deleting an item removes it there too.</li>
-          <li>Your data is not used to train AI models, and not visible to anyone else.</li>
-          <li>You're always in control — review, remove, or delete anything at any time.</li>
+          <li>Your information lives on your phone.</li>
+          <li>What you add is sent securely to the AI model that powers caidal (OpenAI), only so caidal's answers can draw on it. Photos are sent only when you choose to send one. Deleting an item removes it there too.</li>
+          <li>It's not used to train AI models, and no one else can see it.</li>
+          <li>You're always in control: review, change or delete anything, any time.</li>
         </ul>
 
-        <h4>5 · How to share your thoughts</h4>
-        <p>This is the whole point — your honest first impressions. Two easy ways:</p>
+        <h4>6 · How to share your thoughts</h4>
+        <p>This is the whole point: your honest first impressions. Two easy ways:</p>
         <ul>
-          <li>Inside TestFlight: take a screenshot while using caidal, and TestFlight will offer to send it to us with a note.</li>
-          <li>Or just email us anything — what confused you, what you liked, what felt off. Even “I didn't get it” is incredibly useful.</li>
+          <li>Inside TestFlight: take a screenshot while using caidal, and TestFlight offers to send it to us with a note.</li>
+          <li>Or just email us anything: what confused you, what you liked, what felt off. Even “I didn't get it” is incredibly useful.</li>
         </ul>
 
-        <p>That's everything. Thank you for being early — the first people to believe in something are the ones who make it real. 🙌</p>
+        <p>That's everything. Thank you for being early. The first people to believe in something are the ones who make it real.</p>
       </div>
     </div>
   </div>
@@ -137,95 +149,85 @@
         <button class="modal-close" data-close aria-label="Close">&times;</button>
       </div>
       <div class="modal-body">
-        <p>We're building something we genuinely care about, and we want you in early — before it's finished, while your reaction can still shape it.</p>
+        <p>We're building something we care about, and we want you in early: before it's finished, while your reaction can still shape it.</p>
 
         <h4>Intro</h4>
-        <p><b class="brand-ink">caidal</b> is an app to help people get more out of their doctor visits: walk in prepared, understand what actually happened, leave with a clear plan, and carry the whole story into the next visit. Most of us leave appointments foggy, forget half of what was said, and start from zero every time. <b class="brand-ink">caidal</b> is our attempt to fix that.</p>
-        <p>Here's why we're asking you specifically: the first handful of people to try something are the ones who shape what it becomes. Your confusion, your &ldquo;wait, what does this do?&rdquo;, even your &ldquo;I'd never use this&rdquo; — that's the most valuable feedback we can get while it's still soft clay. It's ~15&ndash;20 minutes, you can't break anything, and &ldquo;I didn't get it&rdquo; is genuinely useful. Thank you — it means a lot. 🙏</p>
+        <p><b class="brand-ink">caidal</b> helps you look after someone's health between doctor visits: a parent, a partner, a child, or yourself. You tell it what happens; when a visit comes up, it gets you ready; afterwards it helps you follow through. Most of us leave appointments foggy and start from zero every time. <b class="brand-ink">caidal</b> is our attempt to fix that.</p>
+        <p>The first handful of people to try something shape what it becomes. Your confusion, your “wait, what does this do?”, even your “I'd never use this” is the most valuable feedback we can get right now. It takes about 15–20 minutes, you can't break anything, and “I didn't get it” is genuinely useful. Thank you.</p>
 
-        <h4><b class="brand-ink">caidal's</b> model</h4>
-        <p><b class="brand-ink">caidal</b> has a simple model, and it's all about one thing: supporting your visit experience so it's done thoroughly and reliably. A few ideas make that work.</p>
+        <h4>Three ideas behind <b class="brand-ink">caidal</b></h4>
         <ul>
-          <li><strong>Visits are organized by problem.</strong> <b class="brand-ink">caidal</b> groups your visits under the problem they address, so it can follow the whole <strong>journey</strong> — and each visit is aware of the ones before it. Continuity of care, built in.</li>
-          <li><strong>Your health data lives in four types</strong> — <strong>clinical records</strong>, <strong>personal data</strong>, <strong>documents</strong>, and <strong>notes</strong>. Attach any of them to as many related visits as you like, to give <b class="brand-ink">caidal</b> evidence and sharpen the answers it produces for that visit.</li>
-          <li><strong>Visits produce episodes and documents — recordings you make and files you add.</strong> From these, <b class="brand-ink">caidal</b> extracts <strong>alerts</strong> (things worth paying attention to), <strong>findings</strong> (what was learned about you), and <strong>actions</strong> (steps to take for your health). Crucially, every extraction is <em>grounded in the wider context</em> — the visit itself and all of your data — not just the single recording or page.</li>
+          <li><strong>Problems hold visits, and visits remember.</strong> Each visit belongs to the problem it's about, like Joe's ankle sprain. A new visit knows what happened at the ones before it, even months apart and with different doctors.</li>
+          <li><strong>Tell · Get ready · Check.</strong> That's most of the app. Tell caidal what happens, in your own words. Before a visit, one tap gets you ready. Then check what it made.</li>
+          <li><strong><b class="brand-ink">caidal</b> proposes, you decide.</strong> Whatever it files or makes shows up for you to look at, with <strong>Undo</strong> close by. Anything you haven't read yet carries a <strong>Not reviewed yet</strong> badge.</li>
         </ul>
 
-        <h4><b class="brand-ink">caidal's</b> heartbeat</h4>
-        <p>Two simple rhythms run through the whole app. Feel them once and everything clicks.</p>
-        <p><strong>Draft &rarr; Discuss &rarr; Finalize.</strong> Almost everything <b class="brand-ink">caidal</b> makes for you follows this beat. You kick off a <em>draft</em> right where it belongs — ask it to prepare you for a visit from the chat, or pull alerts, results, and next steps from your recordings and documents inside the visit. From there you <em>discuss</em> the draft in the chat — refine, add, reshape — with the follow-up actions appearing as buttons just above the message box, then you <em>finalize</em>, and it lands in its <strong>hub entry</strong>, ready to use.</p>
-        <p class="muted">The <strong>visit hub</strong> is home base for a single visit: <strong>Preparation, Visit, Alerts, Results, Next steps</strong> — each one both shows what you've finalized and is where you draft it. Rule of thumb: right after you finalize, open the matching hub entry to see what you locked in.</p>
-        <p><strong>Capture &rarr; Refine &rarr; Save.</strong> The second rhythm is getting your health story in with zero friction, through <strong>Scribbles</strong>. The moment something comes to mind — a symptom, a worry, a measurement, a question — jot or speak a quick Scribble — or snap a quick photo. Don't organize it, don't make it perfect; just get it out of your head while it's fresh. Later you shape it into a <strong>Note</strong> or a <strong>Personal Data</strong> point — or even an <strong>Alert</strong>, a <strong>Result</strong>, or a <strong>Next step</strong> — and attach it to any visit. The more complete your story, the more personal and accurate <b class="brand-ink">caidal</b> becomes.</p>
-
-        <h4><b class="brand-ink">caidal's</b> storytelling</h4>
-        <p>Because your visits are organized by problem — and each one remembers the ones before it — <b class="brand-ink">caidal</b> can tell the <strong>story of your journey</strong>, not just hand you a pile of records. Ask for the <strong>whole arc</strong> across a problem's visits, or zoom into a single <strong>thread</strong> built from one kind of data: how a <strong>symptom has progressed</strong>, how a <strong>measurement has trended</strong>, or how a <strong>treatment has worked</strong> over time.</p>
-        <p>That story is there for the two moments that matter most: <strong>reminding yourself</strong> what actually happened between appointments, and <strong>conveying it to your doctor</strong> — a clear, grounded recap instead of &ldquo;um, I think it got a little better?&rdquo;</p>
-
-        <h4>Optional first move (one tap)</h4>
-        <p><b class="brand-ink">caidal</b> can pull your real medical records straight from <strong>Apple Health</strong> with a single button — instant, realistic data to explore with. Totally optional, though: if you'd rather not, or you don't have any records in Apple Health, that's completely fine — nothing here is required, and skipping it won't break or block anything.</p>
-        <p class="muted">And if you do pull them: <b class="brand-ink">caidal</b> only reads what you approve (read-only) and never writes anything back. Like the rest of your data, the records you import are synced to our AI provider so the assistant can ground its answers in them — never sold, never used for ads, and never used to train AI models. You can delete any of it at any time.</p>
-
-        <h4>Before you dive in</h4>
-        <p>The app comes preloaded with example visits and data, some of which you'll use at the end of the walkthrough. For now, stick to the walkthrough script and explore more later.</p>
-
-        <h4>The tasks for you to try (≈15&ndash;20 min)</h4>
-        <p>Pick a &ldquo;case.&rdquo; Think of a health thing you've dealt with — a trick knee, migraines, blood pressure, a recent check-up. Nothing comes to mind? Make one up (say, recurring headaches). That's your storyline.</p>
-
-        <h4>1 &middot; Start a visit — your way</h4>
+        <h4>Finding your way around</h4>
         <ul>
-          <li>A brand-new visit gently nudges you that it has <strong>no data yet</strong> and offers to add some. <strong>For this walkthrough, skip it</strong> (tap <strong>Not now</strong>) — we'll add data on purpose in Step 3.</li>
-          <li>Create a <strong>new visit</strong> for your case (e.g. &ldquo;Headaches — primary care&rdquo;). It opens straight into a chat with a short <strong>intake form</strong>.</li>
-          <li><strong>Try both paths</strong> (the big new thing we'd love your read on): either <strong>fill it in</strong> — only <strong>Title</strong> and <strong>Chief complaint</strong> are required — and tap <strong>Submit</strong>; <em>or</em> tap <strong>Skip form</strong> and just <em>talk</em>, describing what's bothering you and what you want out of the visit in your own words.</li>
-          <li>Either way, the message box opens and you're chatting — tell <b class="brand-ink">caidal</b> what's on your mind and ask whatever you want.</li>
+          <li>The bar at the bottom has three things: <strong>Catch up</strong> (your week: the next visit, how ready it is, and what needs you), the round <strong>+</strong> (add something), and <strong>Chat</strong>.</li>
+          <li>Tap <strong>caidal ⌄</strong> at the top of Catch up to jump to <strong>Problems</strong>, <strong>Visits</strong>, <strong>All Data</strong>, <strong>Chats</strong> and <strong>Prompts</strong>.</li>
+          <li>Your picture at the top left switches between the people you look after.</li>
         </ul>
 
-        <h4>2 &middot; Get prepared (the heartbeat)</h4>
+        <h4>The tasks to try (≈15–20 min)</h4>
+        <p>Start with <strong>Joe</strong>, one of the example people. He has an ankle that keeps giving way, and a visit with Dr. Okafor coming up. When you're done, try the same steps on yourself or on someone you look after.</p>
+
+        <h4>1 · Meet Joe</h4>
         <ul>
-          <li>Whenever you feel ready — right away, or after a few back-and-forth messages — tap the <strong>&#8943; menu (top-right)</strong> &rarr; <strong>&ldquo;Prepare me for the visit&rdquo;</strong>. That's the one command in that menu; <b class="brand-ink">caidal</b> drafts your prep from the conversation so far.</li>
-          <li><strong>Discuss</strong> the draft in the chat — refine it, add a question, reshape it until it feels like <em>your</em> briefing (the follow-up actions show up as buttons just above the message box) &rarr; then <strong>finalize</strong>. Open the <strong>Preparation</strong> hub entry to see what you locked in. <span class="muted">(The pattern everywhere: once you finalize, check the matching hub entry.)</span></li>
-          <li><span class="muted">Heads-up: anywhere inside a visit (a hub entry, Alerts, and so on), a <strong>blue chat button</strong> sits bottom-right, just above the round <strong>Scribble</strong> button — tap it any time to jump straight back to this visit's chat.</span></li>
+          <li>Switch to <strong>Joe</strong> (your picture at the top left, or <strong>Who needs help?</strong> when caidal opens).</li>
+          <li>Look around <strong>Catch up</strong>: his next visit, how ready it is, and the short list of things that need you. Does it make sense at a glance?</li>
         </ul>
 
-        <h4>3 &middot; Give it context</h4>
+        <h4>2 · Tell caidal something</h4>
         <ul>
-          <li>Attach related <strong>data</strong> to the visit via <strong>&#8943; menu &rarr; Data &rarr; Add</strong> — a <strong>personal data</strong> point (a measurement, a symptom) or a <strong>medical record</strong> (if you pulled from Apple Health). Old or rough is fine; we just want the flow.</li>
+          <li>Tap <strong>+</strong> → <strong>Tell caidal</strong>, and say or type something that happened, for example <em>“Joe's ankle swelled again after the walk, about a 6 out of 10.”</em></li>
+          <li><b class="brand-ink">caidal</b> writes it down and files it, and shows you how: <strong>Saved as something that happened</strong>. Tap the kind to change it, or <strong>Undo</strong>. Try one that's a to-do too, like <em>“Order the bigger brace before Friday.”</em></li>
+          <li>Try <strong>+</strong> → <strong>Add a document or photo</strong> and snap any letter or printout. <b class="brand-ink">caidal</b> reads who it's from and what it says.</li>
         </ul>
 
-        <h4>4 &middot; &ldquo;Attend&rdquo; the visit</h4>
+        <h4>3 · Get ready for the visit</h4>
         <ul>
-          <li>Open the <strong>Visit</strong> hub entry and record an <strong>episode</strong> — hit <strong>record</strong> and talk for a bit, saying some doctor-visit-sounding things out loud. Stop, and check the <strong>transcription</strong>. (Record as many episodes as you like.)</li>
-          <li>Right there on the episode, pull out what was said: <strong>draft</strong> its <strong>Alerts</strong> (things worth a closer look), <strong>Results</strong> (findings), and <strong>Next steps</strong> (actions) &rarr; discuss &rarr; finalize. Each lands in its matching hub entry.</li>
+          <li>Open Joe's upcoming visit from Catch up, and tap <strong>Prepare me for the visit</strong>.</li>
+          <li>Watch what it does: it brings in what matters from earlier visits, then makes a <strong>doctor handout</strong> (Joe's story on one page, for the doctor), a <strong>Visit brief</strong> (for you: what changed, what to ask), and fills in the clinic's <strong>forms</strong> it can find.</li>
         </ul>
 
-        <h4>5 &middot; Pull insights from a document</h4>
+        <h4>4 · Check what caidal made</h4>
         <ul>
-          <li>Add a document <strong>inside the visit</strong>: <strong>&#8943; menu &rarr; Data &rarr; Add &rarr; Document</strong> — a <strong>lab or test result</strong>, a <strong>post-visit summary</strong>, or a <strong>discharge note</strong> (an old real one is perfect).</li>
-          <li>Then extract from it <em>inside the matching hub entry</em>: open <strong>Alerts</strong> to pull its <strong>alerts</strong>, <strong>Results</strong> to pull its <strong>findings</strong>, and <strong>Next steps</strong> to pull its <strong>actions</strong> — each via draft &rarr; discuss &rarr; finalize. A great way to make sense of dense labs, test results, and after-visit paperwork.</li>
-          <li><strong>New — no PDF needed:</strong> choose <strong>Scan document</strong> (camera) or <strong>Photos</strong> and <b class="brand-ink">caidal</b> reads the text right on your device, so a snapshot of a lab or letter works just like a file.</li>
-          <li><strong>New — scan &amp; extract straight from the chat:</strong> tap <strong>+</strong> (add data) &rarr; <strong>Documents</strong> &rarr; <strong>Add &amp; extract</strong>, pick what to pull (<strong>Alerts</strong>, <strong>Findings</strong>, or <strong>Actions</strong>), then <strong>Extract</strong> &rarr; discuss &rarr; finalize. Right after finalizing, tap the <strong>View</strong> button that appears in the chat to see exactly what you saved — no digging.</li>
+          <li>Open the visit's <strong>Preparation</strong>. Each piece shows <strong>Check it</strong> until you've opened it. Read them. Is anything wrong, missing, or oddly put?</li>
+          <li>Tell caidal what to change, right in the visit's chat. Then tell it something new, and notice how the visit offers to bring everything up to date.</li>
         </ul>
 
-        <h4>6 &middot; Try Scribbles (quick capture)</h4>
+        <h4>5 · After the visit</h4>
         <ul>
-          <li>Create a <strong>text scribble</strong> about your case &rarr; convert it into a <strong>Note</strong>.</li>
-          <li>Create an <strong>audio scribble</strong> — just speak out a health observation (e.g. <em>&ldquo;Slept badly again, morning headache about a 6 out of 10&rdquo;</em>) &rarr; convert it into <strong>Personal Data</strong>.</li>
-          <li>Create a <strong>photo scribble</strong> — snap a picture of something health-related (a pill bottle, a home reading, a rash) &rarr; convert it into <strong>Personal Data</strong> too.</li>
-          <li>Add <strong>them</strong> to your visit.</li>
+          <li>On the visit, start a <strong>recording</strong> and say a few doctor-visit-sounding things out loud (“The ankle is stable, keep the brace for trails, come back in six weeks”). Stop, and check what it wrote down.</li>
+          <li>Then get the <strong>takeaways</strong>: <b class="brand-ink">caidal</b> pulls out what to watch, what to do and what was learned, and puts them on <strong>Stay on course</strong>.</li>
         </ul>
 
-        <h4>7 &middot; See the journey (continuity of care)</h4>
+        <h4>6 · Find your way, and ask</h4>
         <ul>
-          <li>From the <strong>Problems</strong> tab, open <strong>Ankle sprain</strong> — four example visits for the same problem, laid out on the <strong>journey map</strong>: each visit a stop along the path, the newest ringed. Tap between them, toggle <strong>map / list</strong>, and check the <strong>legend</strong> (&ldquo;what the dots mean&rdquo;). <span class="muted">(You can also reach it from inside any visit via &#8943; menu &rarr; &ldquo;Show full visits trail.&rdquo;)</span></li>
-          <li><strong>New — follow a single thread:</strong> pinch to <strong>zoom</strong> and each visit bubble blooms into a card (why it happened &middot; what was found &middot; how it affects you). Switch the <strong>thread</strong> between <strong>Symptoms</strong>, <strong>Measurements</strong>, and <strong>Treatments</strong> to trace just that one thread across every visit, each with a short summary — or tap <strong>See full journey</strong> for the whole story stitched together.</li>
-          <li>Open the latest and notice it already <strong>knows about the earlier ones</strong>. That &ldquo;it remembers, so you don't have to&rdquo; thread is the heart of the whole app.</li>
+          <li>Tap <strong>caidal ⌄</strong> → <strong>Problems</strong>. Switch between <strong>Areas</strong> and <strong>Time</strong>, and tap the ankle sprain to see its visits.</li>
+          <li>Go to <strong>Visits</strong>, and ask the page a question, such as <em>“What do I usually get ready for an ankle visit?”</em></li>
+          <li>Press and hold the answer → <strong>Make to-dos</strong>. Untick what you don't need, and add the rest to the next visit.</li>
+          <li>Select a few words in any answer, and try <strong>Explain</strong> or <strong>Ask</strong>.</li>
         </ul>
 
-        <p>Do as much or as little as you like — even steps 1&ndash;2 are a huge help. And once you've finished, feel free to roam: explore the example visits, dig through the <strong>&#8943; menu</strong>, break things. When you're done, <strong>screenshot anytime inside TestFlight</strong> (it'll offer to send it to us with a note) or just text/email us: what confused you, what you liked, what felt slow or pointless. Brutal honesty is a gift.</p>
-        <p>Thanks for being early. 🙌 &mdash; the <b class="brand-ink">caidal</b> team</p>
+        <h4>7 · One thing at a time</h4>
+        <ul>
+          <li>On Catch up, tap <strong>Let's take care of things</strong>. Instead of a long list, <b class="brand-ink">caidal</b> reads Joe's open to-dos and hands you one.</li>
+          <li>Ask for <em>“Something quick”</em>. Mark it <strong>Done</strong>, leave it for later with <strong>Not now</strong>, or <strong>Raise it at the visit</strong>.</li>
+        </ul>
+
+        <h4>8 · Now, someone real</h4>
+        <ul>
+          <li>Switch to yourself, or add someone you look after (your picture at the top left → add a person).</li>
+          <li>Tap <strong>+</strong> → <strong>A visit is coming up</strong>, and say what it's for. Tell caidal a thing or two, then <strong>Prepare me for the visit</strong>. Old or made-up details are fine; we just want to see how it feels.</li>
+        </ul>
+
+        <p>Do as much or as little as you like; even steps 1–3 are a huge help. Afterwards, feel free to roam: try Sarah and Gordon, open All Data, poke at things. When you're done, <strong>take a screenshot inside TestFlight</strong> (it offers to send it to us with a note), or just text or email us: what confused you, what you liked, what felt slow or pointless. Brutal honesty is a gift.</p>
       </div>
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
