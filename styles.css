@@ -495,7 +495,7 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 }
 
 @media (max-width: 860px) {
-  .nav-toggle { display: flex; margin-right: -8px; }
+  .nav-toggle { display: flex; order: 2; margin-right: -8px; }
   nav ul {
     display: none;
     position: absolute;
