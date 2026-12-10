@@ -192,7 +192,7 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
   margin-right: 8px;
   vertical-align: 1px;
 }
-.phone--hero { justify-self: center; max-width: 320px; }
+.phone--hero { justify-self: center; width: 320px; max-width: 100%; }
 
 /* ─────────────── Mission ─────────────── */
 .mission { background: var(--wash); padding: 64px 0; }
@@ -516,7 +516,7 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 
   .hero { padding: 48px 0 56px; }
   .hero-grid, .feature, .who-grid { grid-template-columns: 1fr; gap: 44px; }
-  .phone--hero { max-width: 280px; }
+  .phone--hero { width: 280px; }
   .feature--flip .feature-shots { order: 0; }
   .feature + .feature { margin-top: 80px; }
   .loop, .between, .makes, .who, .trust { padding: 72px 0; }
