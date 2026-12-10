@@ -94,3 +94,90 @@ document.querySelectorAll('.modal').forEach(m => {
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') document.querySelectorAll('.modal:not([hidden])').forEach(closeModal);
 });
+
+/* ─────────────── Welcome animation ───────────────
+   The app's first-launch beat: the dot and ring slide away as the heart turns upright,
+   it beats twice (bup-bup, bup-bup), turns back as the dot and ring return,
+   then the logo flies into its place in the header. Tap or press a key to skip. */
+(function () {
+  const root = document.documentElement;
+  const overlay = document.querySelector('.intro-overlay');
+  if (!overlay || !root.classList.contains('intro')) return;
+  try { sessionStorage.setItem('caidal-intro', '1'); } catch (e) {}
+
+  const mark = overlay.querySelector('.intro-mark');
+  const dot = overlay.querySelector('.intro-dot');
+  const ring = overlay.querySelector('.intro-ring');
+  const heart = overlay.querySelector('.intro-heart');
+  const beat = overlay.querySelector('.intro-beat');
+  const target = document.querySelector('.brand-mark');
+  const ease = 'cubic-bezier(.42,0,.58,1)';
+  const opts = (duration, delay = 0, easing = ease) => ({ duration, delay, easing, fill: 'forwards' });
+  let done = false;
+
+  function finish() {
+    if (done) return;
+    done = true;
+    root.classList.remove('intro');
+    overlay.remove();
+  }
+  overlay.addEventListener('click', finish);
+  addEventListener('keydown', finish, { once: true });
+
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const away = (el, dx) => el.animate(
+    [{ transform: 'translateX(0)', opacity: 1 }, { transform: `translateX(${dx}px)`, opacity: 0 }], opts(500));
+  const back = (el, dx) => el.animate(
+    [{ transform: `translateX(${dx}px)`, opacity: 0 }, { transform: 'translateX(0)', opacity: 1 }], opts(500));
+
+  async function play() {
+    setTimeout(finish, 6000); // safety net
+    await wait(450);
+    if (done) return;
+    // The dot and ring slide away as the heart turns upright…
+    away(dot, -150); away(ring, 150);
+    heart.animate([{ transform: 'rotate(-90deg)' }, { transform: 'rotate(0deg)' }], opts(500));
+    await wait(600);
+    if (done) return;
+    // …it beats on its own: two bup-bups, like the app.
+    const beats = beat.animate([
+      { transform: 'scale(1)',    easing: 'ease-out' },
+      { transform: 'scale(1.12)', offset: 0.14 / 0.84, easing: 'ease-in' },
+      { transform: 'scale(1)',    offset: 0.30 / 0.84, easing: 'ease-out' },
+      { transform: 'scale(1.08)', offset: 0.42 / 0.84, easing: 'ease-in' },
+      { transform: 'scale(1)',    offset: 0.62 / 0.84 },
+      { transform: 'scale(1)' },
+    ], { duration: 840, iterations: 2 });
+    await Promise.race([beats.finished, wait(1800)]);
+    if (done) return;
+    // …then turns sideways as the dot and ring come back: the logo again…
+    back(dot, -150); back(ring, 150);
+    heart.animate([{ transform: 'rotate(0deg)' }, { transform: 'rotate(-90deg)' }], opts(500));
+    await wait(550);
+    if (done) return;
+    // …and it lands where it lives, top left.
+    const from = mark.getBoundingClientRect();
+    const to = target ? target.getBoundingClientRect() : null;
+    if (to && to.width) {
+      const dx = to.left - from.left, dy = to.top - from.top, k = to.width / from.width;
+      mark.animate([{ transform: 'none' }, { transform: `translate(${dx}px, ${dy}px) scale(${k})` }],
+        opts(650, 0, 'cubic-bezier(.65,0,.35,1)'));
+    }
+    overlay.animate([{ backgroundColor: 'rgba(255,255,255,1)' }, { backgroundColor: 'rgba(255,255,255,0)' }],
+      opts(450, 200));
+    await wait(650);
+    finish();
+  }
+
+  // Opened in a background tab? Hold the logo until the page is actually seen.
+  if (document.hidden) {
+    const onShow = () => {
+      if (document.hidden) return;
+      document.removeEventListener('visibilitychange', onShow);
+      play();
+    };
+    document.addEventListener('visibilitychange', onShow);
+  } else {
+    play();
+  }
+})();

@@ -485,6 +485,33 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 /* ...but bold + ink in headers/subheaders, so it blends as normal heading text. */
 .modal-body h3 .brand-ink, .modal-body h4 .brand-ink { color: var(--ink); font-weight: inherit; }
 
+/* ─────────────── Welcome animation (index only; html.intro set in <head>) ─────────────── */
+.intro-overlay { display: none; }
+html.intro .intro-overlay {
+  display: grid;
+  place-items: center;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: #fff;
+  cursor: pointer;
+}
+html.intro .brand-mark { opacity: 0; }
+html.intro body { overflow: hidden; }
+/* The logo in the app's geometry: 808 × 462 units (dot · sideways heart · ring). */
+.intro-mark {
+  position: relative;
+  width: min(260px, 58vw);
+  aspect-ratio: 808 / 462;
+  transform-origin: 0 0;
+}
+.intro-dot, .intro-heart, .intro-ring { position: absolute; display: block; }
+.intro-dot  { left: 0; top: 35.39%; width: 16.71%; height: 29.22%; fill: var(--blue); overflow: visible; }
+.intro-ring { left: 80.22%; top: 32.68%; width: 19.80%; height: 34.63%; fill: none; stroke: var(--blue); stroke-width: 41; overflow: visible; }
+.intro-heart { left: 20.92%; top: 4.545%; width: 57.18%; height: 90.91%; transform: rotate(-90deg); }
+.intro-beat, .intro-beat svg { width: 100%; height: 100%; display: block; }
+.intro-beat svg { fill: #FF0000; }
+
 /* ─────────────── Responsive ─────────────── */
 @media (max-width: 980px) {
   .steps { grid-template-columns: 1fr; gap: 64px; }

@@ -16,9 +16,28 @@
 
   <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=10">
+  <script>
+    /* Welcome animation: once per visit, never for reduced motion. */
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('caidal-intro')) {
+        document.documentElement.classList.add('intro');
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
+
+  <!-- Welcome: the logo, the heart turns upright and beats, then the logo lands top left -->
+  <div class="intro-overlay" aria-hidden="true">
+    <div class="intro-mark">
+      <svg class="intro-dot" viewBox="0 0 2 2"><circle cx="1" cy="1" r="1"/></svg>
+      <div class="intro-heart"><div class="intro-beat">
+        <svg viewBox="0 0 1 1" preserveAspectRatio="none"><path d="M.5 .96C.22 .76 0 .58 0 .33C0 .14 .12 .02 .27 .02C.38 .02 .46 .08 .5 .17C.54 .08 .62 .02 .73 .02C.88 .02 1 .14 1 .33C1 .58 .78 .76 .5 .96Z"/></svg>
+      </div></div>
+      <svg class="intro-ring" viewBox="0 0 160 160"><circle cx="80" cy="80" r="59.5"/></svg>
+    </div>
+  </div>
 
   <header class="site-header">
     <div class="header-inner">
@@ -321,6 +340,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
