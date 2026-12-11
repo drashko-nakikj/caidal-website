@@ -47,19 +47,22 @@ if (sections.length && 'IntersectionObserver' in window) {
 // Paste each beta video's YouTube URL here. A section's "Watch it on YouTube" link
 // stays hidden until its URL is filled in.
 const VIDEOS = {
-  prep: '',         // 1 · Get ready
-  check: '',        // 2 · Check what caidal made
-  record: '',       // 3 · Capture the visit
-  takeaways: '',    // 4 · What did the visit mean?
-  mismatch: '',     // 5 · Spot a mismatch, ask the doctor
-  hardMessage: '',  // 7 · The hard message
-  tell: '',         // 8 · Feed caidal
-  navigate: '',     // 15 · Find your way
-  todo: '',         // 16 · One thing at a time
-  visitTodos: '',   // 17 · Ready for the visit
+  all: 'https://www.youtube.com/playlist?list=PLccq-OGpg6aA', // the whole playlist
+  start: 'https://www.youtube.com/watch?v=b0Vtfbs7OCg&list=PLccq-OGpg6aA',        // 0a · Get started
+  care: 'https://www.youtube.com/watch?v=dDqrZAsxBko&list=PLccq-OGpg6aA',         // 0b · Look after someone
+  prep: 'https://www.youtube.com/watch?v=bA0Ag4EGFvs&list=PLccq-OGpg6aA',         // 1 · Get ready
+  check: 'https://www.youtube.com/watch?v=fXkczVUJ4sQ&list=PLccq-OGpg6aA',        // 2 · Check what caidal made
+  record: 'https://www.youtube.com/watch?v=6V2av4vYSS8&list=PLccq-OGpg6aA',       // 3 · Capture the visit
+  takeaways: 'https://www.youtube.com/watch?v=4PFCrS6o1C8&list=PLccq-OGpg6aA',    // 4 · What did the visit mean?
+  mismatch: 'https://www.youtube.com/watch?v=uZayNxPu5gQ&list=PLccq-OGpg6aA',     // 5 · Spot a mismatch, ask the doctor
+  hardMessage: 'https://www.youtube.com/watch?v=y7kscxZPIL0&list=PLccq-OGpg6aA',  // 7 · The hard message
+  tell: 'https://www.youtube.com/watch?v=YigNrt8Yt-o&list=PLccq-OGpg6aA',         // 8 · Feed caidal
+  navigate: 'https://www.youtube.com/watch?v=9aXFZWgNU3Y&list=PLccq-OGpg6aA',     // 15 · Find your way
+  todo: 'https://www.youtube.com/watch?v=18wD6CUDSGg&list=PLccq-OGpg6aA',         // 16 · One thing at a time
+  visitTodos: 'https://www.youtube.com/watch?v=Dg5w8pFWVro&list=PLccq-OGpg6aA',   // 17 · Ready for the visit
 };
 
-document.querySelectorAll('a.watch[data-video]').forEach(a => {
+document.querySelectorAll('a[data-video]').forEach(a => {
   const url = VIDEOS[a.dataset.video];
   if (url) {
     a.href = url;

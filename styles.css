@@ -146,6 +146,12 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 .link-btn--white { color: #fff; }
 
 .actions { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.next-steps { list-style: none; margin: 2.25rem 0 0; padding: 0; display: grid; gap: 16px; }
+.next-step { display: grid; grid-template-columns: 26px 1fr; gap: 16px; align-items: start; background: var(--wash); border-radius: 18px; padding: 22px 22px 24px; }
+.next-step .step-num { margin-top: 2px; }
+.next-step h3 { margin: 0 0 .35em; }
+.next-step p { margin: 0 0 1.1em; }
+.invite-line { margin: 1.5rem 0 2.5rem; color: var(--muted); }
 
 /* ─────────────── Phone frames (screenshots from the demo app) ─────────────── */
 .phone {
@@ -279,7 +285,8 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 
 .watch { display: block; font-weight: 700; color: var(--blue-ink); text-decoration: none; }
 .watch:hover { text-decoration: underline; }
-.watch[hidden] { display: none; }
+.watch[hidden], .link-btn[hidden] { display: none; }
+.watch--all { margin-top: 16px; }
 .watch-links { display: flex; flex-direction: column; gap: 6px; }
 
 /* ─────────────── Between visits ─────────────── */
@@ -477,6 +484,9 @@ nav a.nav-cta:hover { background: var(--blue-deep); }
 .modal-body h4:first-child { margin-top: 0; }
 .modal-body p { margin: 0 0 .9em; line-height: 1.6; }
 .modal-body ul { margin: 0 0 1em; padding-left: 1.25em; }
+.watch-first { background: var(--wash); border-radius: 12px; padding: 12px 16px; margin: 0 0 1em; display: flex; flex-direction: column; gap: 4px; }
+.modal-body .watch-first p { margin: 0; color: var(--muted); font-size: .95rem; }
+.modal-body .try-it { font-weight: 600; margin: 0 0 .4em; }
 .modal-body li { margin-bottom: .4em; line-height: 1.55; }
 .modal-body .muted { color: var(--muted); font-size: .9rem; }
 

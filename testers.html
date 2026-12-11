@@ -7,7 +7,7 @@
   <meta name="description" content="Help shape caidal. Join the early testers trying it before anyone else.">
   <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
 
@@ -58,10 +58,39 @@
         <p>Testing is invite-only for now, while the circle is small. Already invited? Check your email for a message from TestFlight and follow the steps — it takes about five minutes. Want in? Reach out and we'll be in touch as we open more spots.</p>
       </div>
 
-      <div class="actions">
-        <button class="btn" data-modal="tester-guide">Read the full setup guide</button>
-        <button class="btn" data-modal="testing-guide">See the step-by-step testing guide</button>
-        <a class="link-btn" href="mailto:drashko.nakikj@gmail.com?subject=caidal%20beta%20invite">Request an invite &rarr;</a>
+      <ol class="next-steps">
+        <li class="next-step">
+          <span class="step-num">1</span>
+          <div>
+            <h3>First, get set up.</h3>
+            <p>We'll help you install the app and get things started. It takes about 10 minutes, and no tech skills are needed.</p>
+            <button class="btn" data-modal="tester-guide">Follow the setup guide</button>
+          </div>
+        </li>
+        <li class="next-step">
+          <span class="step-num">2</span>
+          <div>
+            <h3>Then, try it.</h3>
+            <p>Once you're all set, just follow the simple steps for what to try in the app. Each one has a short video, so you can watch it first, then do the same.</p>
+            <button class="btn" data-modal="testing-guide">Follow the step-by-step testing guide</button>
+          </div>
+        </li>
+      </ol>
+      <p class="invite-line">Not invited yet? <a class="link-btn" href="mailto:drashko.nakikj@gmail.com?subject=caidal%20beta%20invite">Request an invite &rarr;</a></p>
+
+      <div class="value-item">
+        <h3>Short videos.</h3>
+        <p>Each step of the testing guide has a short video, a minute or two, on the example people. Watch one, then do the same on Joe.</p>
+        <div class="watch-links">
+          <a class="watch" data-video="care" hidden>1 · Meet Joe &rarr;</a>
+          <a class="watch" data-video="tell" hidden>2 · Tell caidal something &rarr;</a>
+          <a class="watch" data-video="prep" hidden>3 · Get ready for the visit &rarr;</a>
+          <a class="watch" data-video="check" hidden>4 · Check what caidal made &rarr;</a>
+          <a class="watch" data-video="record" hidden>5 · During the visit: record it &rarr;</a>
+          <a class="watch" data-video="takeaways" hidden>6 · After the visit: the takeaways &rarr;</a>
+          <a class="watch" data-video="mismatch" hidden>6 · After the visit: ask the doctor &rarr;</a>
+        </div>
+        <a class="watch watch--all" data-video="all" hidden>Watch all the short videos &rarr;</a>
       </div>
     </section>
   </main>
@@ -109,6 +138,7 @@
           <li><strong>Optional extras.</strong> On “Ready to launch” you can bring in your Apple Health records and fill in your profile. Both are optional; a check shows what you've done.</li>
           <li><strong>Then in.</strong> Tap <strong>Start my first visit</strong> to set one up right away, or <strong>Skip for now</strong> to look around first.</li>
         </ul>
+        <a class="watch" data-video="start" hidden>Watch: Get started &rarr;</a>
 
         <h4>3 · Example people to explore</h4>
         <p>Next to your own profile, caidal comes with three example people, so there's something to try from the first minute: <strong>Joe</strong> (an adult with a recurring ankle sprain), <strong>Sarah</strong> (a child, age 3) and <strong>Gordon</strong> (age 79). When you open caidal it asks <strong>Who needs help?</strong>; tap a person to switch. You can also switch from your picture at the top left of Catch up.</p>
@@ -153,7 +183,7 @@
 
         <h4>Intro</h4>
         <p><b class="brand-ink">caidal</b> helps you look after someone's health between doctor visits: a parent, a partner, a child, or yourself. You tell it what happens; when a visit comes up, it gets you ready; afterwards it helps you follow through. Most of us leave appointments foggy and start from zero every time. <b class="brand-ink">caidal</b> is our attempt to fix that.</p>
-        <p>The first handful of people to try something shape what it becomes. Your confusion, your “wait, what does this do?”, even your “I'd never use this” is the most valuable feedback we can get right now. It takes about 15–20 minutes, you can't break anything, and “I didn't get it” is genuinely useful. Thank you.</p>
+        <p>The first handful of people to try something shape what it becomes. Your confusion, your “wait, what does this do?”, even your “I'd never use this” is the most valuable feedback we can get right now. It takes about 15 minutes, you can't break anything, and “I didn't get it” is genuinely useful. Thank you.</p>
 
         <h4>Three ideas behind <b class="brand-ink">caidal</b></h4>
         <ul>
@@ -169,16 +199,26 @@
           <li>Your picture at the top left switches between the people you look after.</li>
         </ul>
 
-        <h4>The tasks to try (≈15–20 min)</h4>
-        <p>Start with <strong>Joe</strong>, one of the example people. He has an ankle that keeps giving way, and a visit with Dr. Okafor coming up. When you're done, try the same steps on yourself or on someone you look after.</p>
+        <h4>The tasks to try (≈15 min)</h4>
+        <p>Start with <strong>Joe</strong>, one of the example people. He has an ankle that keeps giving way, and a visit with Dr. Okafor coming up. Each step has a short video: watch it, then do the same. When you're done, try the same steps on yourself or on someone you look after.</p>
 
         <h4>1 · Meet Joe</h4>
+        <div class="watch-first">
+          <p>First, watch how it's done:</p>
+          <a class="watch" data-video="care" hidden>Look after someone &rarr;</a>
+        </div>
+        <p class="try-it">Then do it yourself, step by step:</p>
         <ul>
           <li>Switch to <strong>Joe</strong> (your picture at the top left, or <strong>Who needs help?</strong> when caidal opens).</li>
           <li>Look around <strong>Catch up</strong>: his next visit, how ready it is, and the short list of things that need you. Does it make sense at a glance?</li>
         </ul>
 
         <h4>2 · Tell caidal something</h4>
+        <div class="watch-first">
+          <p>First, watch how it's done:</p>
+          <a class="watch" data-video="tell" hidden>Feed caidal &rarr;</a>
+        </div>
+        <p class="try-it">Then do it yourself, step by step:</p>
         <ul>
           <li>Tap <strong>+</strong> → <strong>Tell caidal</strong>, and say or type something that happened, for example <em>“Joe's ankle swelled again after the walk, about a 6 out of 10.”</em></li>
           <li><b class="brand-ink">caidal</b> writes it down and files it, and shows you how: <strong>Saved as something that happened</strong>. Tap the kind to change it, or <strong>Undo</strong>. Try one that's a to-do too, like <em>“Order the bigger brace before Friday.”</em></li>
@@ -186,49 +226,55 @@
         </ul>
 
         <h4>3 · Get ready for the visit</h4>
+        <div class="watch-first">
+          <p>First, watch how it's done:</p>
+          <a class="watch" data-video="prep" hidden>Get ready for a visit &rarr;</a>
+        </div>
+        <p class="try-it">Then do it yourself, step by step:</p>
         <ul>
           <li>Open Joe's upcoming visit from Catch up, and tap <strong>Prepare me for the visit</strong>.</li>
           <li>Watch what it does: it brings in what matters from earlier visits, then makes a <strong>doctor handout</strong> (Joe's story on one page, for the doctor), a <strong>Visit brief</strong> (for you: what changed, what to ask), and fills in the clinic's <strong>forms</strong> it can find.</li>
         </ul>
 
         <h4>4 · Check what caidal made</h4>
+        <div class="watch-first">
+          <p>First, watch how it's done:</p>
+          <a class="watch" data-video="check" hidden>Check what caidal made &rarr;</a>
+        </div>
+        <p class="try-it">Then do it yourself, step by step:</p>
         <ul>
           <li>Open the visit's <strong>Preparation</strong>. Each piece shows <strong>Check it</strong> until you've opened it. Read them. Is anything wrong, missing, or oddly put?</li>
           <li>Tell caidal what to change, right in the visit's chat. Then tell it something new, and notice how the visit offers to bring everything up to date.</li>
         </ul>
 
-        <h4>5 · After the visit</h4>
+        <h4>5 · During the visit</h4>
+        <div class="watch-first">
+          <p>First, watch how it's done:</p>
+          <a class="watch" data-video="record" hidden>Capture the visit &rarr;</a>
+        </div>
+        <p class="try-it">Then do it yourself, step by step:</p>
         <ul>
-          <li>On the visit, start a <strong>recording</strong> and say a few doctor-visit-sounding things out loud (“The ankle is stable, keep the brace for trails, come back in six weeks”). Stop, and check what it wrote down.</li>
-          <li>Then get the <strong>takeaways</strong>: <b class="brand-ink">caidal</b> pulls out what to watch, what to do and what was learned, and puts them on <strong>Stay on course</strong>.</li>
+          <li>On the visit, start a <strong>recording</strong>. At a real visit, it captures your conversation with the doctor; or, right after, you can tell it in your own words what the doctor said.</li>
+          <li>For the test, just say a few doctor-visit-sounding things out loud (“The ankle is stable, keep the brace for trails, come back in six weeks”). Stop, and check what it wrote down.</li>
+        </ul>
+
+        <h4>6 · After the visit</h4>
+        <div class="watch-first">
+          <p>First, watch how it's done:</p>
+          <a class="watch" data-video="takeaways" hidden>What did the visit mean? &rarr;</a>
+          <a class="watch" data-video="mismatch" hidden>Spot a mismatch, ask the doctor &rarr;</a>
+        </div>
+        <p class="try-it">Then do it yourself, step by step:</p>
+        <ul>
+          <li>Get the <strong>takeaways</strong>: <b class="brand-ink">caidal</b> pulls out what to watch, what to do and what was learned from the visit, and puts them on <strong>Stay on course</strong>.</li>
           <li>Close the loop: in the visit's chat, tap <strong>+</strong> → <strong>Message a doctor</strong> and say what you want to ask, in your own words (<em>“The discharge summary says something different about running. Which is right?”</em>). <b class="brand-ink">caidal</b> drafts the message, and every statement in it shows the records behind it. Change what you like, then <strong>Save message</strong>.</li>
         </ul>
 
-        <h4>6 · Find your way, and ask</h4>
-        <ul>
-          <li>Tap <strong>caidal ⌄</strong> → <strong>Problems</strong>. Switch between <strong>Areas</strong> and <strong>Time</strong>, and tap the ankle sprain to see its visits.</li>
-          <li>Go to <strong>Visits</strong>, and ask the page a question, such as <em>“What do I usually get ready for an ankle visit?”</em></li>
-          <li>Press and hold the answer → <strong>Make to-dos</strong>. Untick what you don't need, and add the rest to the next visit.</li>
-          <li>Select a few words in any answer, and try <strong>Explain</strong> or <strong>Ask</strong>.</li>
-        </ul>
-
-        <h4>7 · One thing at a time</h4>
-        <ul>
-          <li>On Catch up, tap <strong>Let's take care of things</strong>. Instead of a long list, <b class="brand-ink">caidal</b> reads Joe's open to-dos and hands you one.</li>
-          <li>Ask for <em>“Something quick”</em>. Mark it <strong>Done</strong>, leave it for later with <strong>Not now</strong>, or <strong>Raise it at the visit</strong>.</li>
-        </ul>
-
-        <h4>8 · Now, someone real</h4>
-        <ul>
-          <li>Switch to yourself, or add someone you look after (your picture at the top left → add a person).</li>
-          <li>Tap <strong>+</strong> → <strong>A visit is coming up</strong>, and say what it's for. Tell caidal a thing or two, then <strong>Prepare me for the visit</strong>. Old or made-up details are fine; we just want to see how it feels.</li>
-        </ul>
-
-        <p>Do as much or as little as you like; even steps 1–3 are a huge help. Afterwards, feel free to roam: try Sarah and Gordon, open All Data, poke at things. When you're done, <strong>take a screenshot inside TestFlight</strong> (it offers to send it to us with a note), or just text or email us: what confused you, what you liked, what felt slow or pointless. Brutal honesty is a gift.</p>
+        <p>Do as much or as little as you like; even steps 1–3 are a huge help. Afterwards, feel free to roam: watch the other short videos, try Sarah and Gordon, open All Data, poke at things. When you're done, <strong>take a screenshot inside TestFlight</strong> (it offers to send it to us with a note), or just text or email us: what confused you, what you liked, what felt slow or pointless. Brutal honesty is a gift.</p>
       </div>
     </div>
   </div>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>
