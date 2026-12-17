@@ -60,10 +60,12 @@ const VIDEOS = {
   navigate: 'https://www.youtube.com/watch?v=9aXFZWgNU3Y&list=PLccq-OGpg6aA',     // 15 · Find your way
   todo: 'https://www.youtube.com/watch?v=18wD6CUDSGg&list=PLccq-OGpg6aA',         // 16 · One thing at a time
   visitTodos: 'https://www.youtube.com/watch?v=Dg5w8pFWVro&list=PLccq-OGpg6aA',   // 17 · Ready for the visit
+  safe: '',                                                                     // the safety short (paste its YouTube URL)
 };
 
 document.querySelectorAll('a[data-video]').forEach(a => {
-  const url = VIDEOS[a.dataset.video];
+  // the safety short opens the caidal playlist on YouTube until its own URL is pasted in
+  const url = VIDEOS[a.dataset.video] || (a.dataset.video === 'safe' ? VIDEOS.all : '');
   if (url) {
     a.href = url;
     a.target = '_blank';

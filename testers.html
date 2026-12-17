@@ -7,7 +7,7 @@
   <meta name="description" content="Help shape caidal. Join the early testers trying it before anyone else.">
   <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -33,6 +33,50 @@
   </header>
 
   <main>
+    <!-- ─────────────── Safe first: data · privacy ─────────────── -->
+    <section class="safe" aria-labelledby="safe-title">
+      <div class="wrap safe-inner">
+        <div class="safe-text">
+          <p class="eyebrow">Before anything else</p>
+          <h2 id="safe-title">Your health story, kept safe.</h2>
+          <div class="safe-grid">
+            <article>
+              <span class="safe-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 1 1 6 0v3H9Z"/></svg>
+              </span>
+              <h3>Your data is safe.</h3>
+              <p>Everything you add lives on your iPhone, behind your phone's own lock. caidal doesn't keep a copy on its own servers. Hospital records come in through Apple Health, and only if you choose to connect it.</p>
+            </article>
+            <article>
+              <span class="safe-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6Z"/></svg>
+              </span>
+              <h3>Your privacy is protected.</h3>
+              <p>To answer you, caidal sends what it needs, encrypted, through its own secure server to OpenAI's API. Only your account can reach it. It's never used to train AI, never sold, never used for ads. Delete something in caidal, and it's deleted there too.</p>
+            </article>
+          </div>
+        </div>
+        <a class="safe-short" data-video="safe" aria-label="Watch the safety story on YouTube">
+          <img src="assets/screens/safe-short.jpg" alt="Is my health data safe? caidal's short video" width="540" height="960" loading="lazy">
+          <span class="safe-short-cap"><span class="safe-play" aria-hidden="true">&#9654;</span>Watch on YouTube</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ─────────────── Then, the money question ─────────────── -->
+    <section class="free" aria-labelledby="free-title">
+      <div class="wrap">
+        <div class="free-inner">
+          <p class="free-zero" aria-hidden="true">$0</p>
+          <div>
+            <h2 id="free-title">You won't pay for the AI.</h2>
+            <p>Testing is free, and the AI is on us: every question, every handout, every recording. Each tester gets a monthly allowance that we cover. If it ever runs out, caidal simply pauses its answers until next month. You'll never be charged, and never asked for a card.</p>
+            <p class="free-note">See what's left any time in Settings &rarr; Usage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section prose">
       <h2>Testers</h2>
       <p class="lead">Help shape caidal.</p>
@@ -50,7 +94,7 @@
 
       <div class="value-item">
         <h3>What you can count on.</h3>
-        <p>It's free, and always will be for testers. Your data stays yours: you can review or delete anything at any time, and it's never sold or used for ads. There's no commitment: use it a lot, a little, or once. And we read every piece of feedback.</p>
+        <p>There's no commitment: use it a lot, a little, or once. And we read every piece of feedback.</p>
       </div>
 
       <div class="value-item">
@@ -275,6 +319,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>
