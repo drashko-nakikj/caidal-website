@@ -48,24 +48,24 @@ if (sections.length && 'IntersectionObserver' in window) {
 // stays hidden until its URL is filled in.
 const VIDEOS = {
   all: 'https://www.youtube.com/playlist?list=PLccq-OGpg6aA', // the whole playlist
-  start: 'https://www.youtube.com/watch?v=b0Vtfbs7OCg&list=PLccq-OGpg6aA',        // 0a · Get started
-  care: 'https://www.youtube.com/watch?v=dDqrZAsxBko&list=PLccq-OGpg6aA',         // 0b · Look after someone
-  prep: 'https://www.youtube.com/watch?v=bA0Ag4EGFvs&list=PLccq-OGpg6aA',         // 1 · Get ready
-  check: 'https://www.youtube.com/watch?v=fXkczVUJ4sQ&list=PLccq-OGpg6aA',        // 2 · Check what caidal made
-  record: 'https://www.youtube.com/watch?v=6V2av4vYSS8&list=PLccq-OGpg6aA',       // 3 · Capture the visit
-  takeaways: 'https://www.youtube.com/watch?v=4PFCrS6o1C8&list=PLccq-OGpg6aA',    // 4 · What did the visit mean?
-  mismatch: 'https://www.youtube.com/watch?v=uZayNxPu5gQ&list=PLccq-OGpg6aA',     // 5 · Spot a mismatch, ask the doctor
-  hardMessage: 'https://www.youtube.com/watch?v=y7kscxZPIL0&list=PLccq-OGpg6aA',  // 7 · The hard message
-  tell: 'https://www.youtube.com/watch?v=YigNrt8Yt-o&list=PLccq-OGpg6aA',         // 8 · Feed caidal
-  navigate: 'https://www.youtube.com/watch?v=9aXFZWgNU3Y&list=PLccq-OGpg6aA',     // 15 · Find your way
-  todo: 'https://www.youtube.com/watch?v=18wD6CUDSGg&list=PLccq-OGpg6aA',         // 16 · One thing at a time
-  visitTodos: 'https://www.youtube.com/watch?v=Dg5w8pFWVro&list=PLccq-OGpg6aA',   // 17 · Ready for the visit
+  start: 'https://www.youtube.com/watch?v=LTGyCjDVXqA&list=PLccq-OGpg6aA',        // 0a · Get started
+  care: 'https://www.youtube.com/watch?v=9OeiwcF4JA0&list=PLccq-OGpg6aA',         // 0b · Look after someone
+  prep: 'https://www.youtube.com/watch?v=bzxMRlfs-M0&list=PLccq-OGpg6aA',         // 1 · Get ready
+  check: 'https://www.youtube.com/watch?v=FTSIAK6S1I4&list=PLccq-OGpg6aA',        // 2 · Check what caidal made
+  record: 'https://www.youtube.com/watch?v=_g5vSt-nMfI&list=PLccq-OGpg6aA',       // 3 · Capture the visit
+  takeaways: 'https://www.youtube.com/watch?v=AULNbSBotco&list=PLccq-OGpg6aA',    // 4 · What did the visit mean?
+  mismatch: 'https://www.youtube.com/watch?v=r11o3XSQYTE&list=PLccq-OGpg6aA',     // 5 · Spot a mismatch, ask the doctor
+  hardMessage: 'https://www.youtube.com/watch?v=-5Fs4sP9ekg&list=PLccq-OGpg6aA',  // 7 · The hard message
+  tell: 'https://www.youtube.com/watch?v=SewVJerVJE4&list=PLccq-OGpg6aA',         // 8 · Feed caidal
+  navigate: 'https://www.youtube.com/watch?v=IUGGplmdmbs&list=PLccq-OGpg6aA',     // 15 · Find your way
+  todo: '',         // 16 · One thing at a time
+  visitTodos: '',   // 17 · Ready for the visit
   safe: '',                                                                     // the safety short (paste its YouTube URL)
 };
 
 document.querySelectorAll('a[data-video]').forEach(a => {
-  // the safety short opens the caidal playlist on YouTube until its own URL is pasted in
-  const url = VIDEOS[a.dataset.video] || (a.dataset.video === 'safe' ? VIDEOS.all : '');
+  // a video that isn't up yet (empty URL) opens the caidal playlist on YouTube instead
+  const url = VIDEOS[a.dataset.video] || VIDEOS.all;
   if (url) {
     a.href = url;
     a.target = '_blank';
