@@ -58,9 +58,9 @@ const VIDEOS = {
   hardMessage: 'https://www.youtube.com/watch?v=-5Fs4sP9ekg&list=PLccq-OGpg6aA',  // 7 · The hard message
   tell: 'https://www.youtube.com/watch?v=SewVJerVJE4&list=PLccq-OGpg6aA',         // 8 · Feed caidal
   navigate: 'https://www.youtube.com/watch?v=IUGGplmdmbs&list=PLccq-OGpg6aA',     // 15 · Find your way
-  todo: '',         // 16 · One thing at a time
-  visitTodos: '',   // 17 · Ready for the visit
-  safe: '',                                                                     // the safety short (paste its YouTube URL)
+  todo: 'https://www.youtube.com/watch?v=f5FjOHYKk74&list=PLccq-OGpg6aA',        // 16 · One thing at a time
+  visitTodos: 'https://www.youtube.com/watch?v=GGCi6CBHypI&list=PLccq-OGpg6aA',  // 17 · Ready for the visit
+  safe: 'https://www.youtube.com/shorts/lpzV-mBFps8',                          // the safety short
 };
 
 document.querySelectorAll('a[data-video]').forEach(a => {
