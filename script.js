@@ -54,8 +54,8 @@ const VIDEOS = {
   check: 'https://www.youtube.com/watch?v=FTSIAK6S1I4&list=PLccq-OGpg6aA',        // 2 · Check what caidal made
   record: 'https://www.youtube.com/watch?v=_g5vSt-nMfI&list=PLccq-OGpg6aA',       // 3 · Capture the visit
   takeaways: 'https://www.youtube.com/watch?v=AULNbSBotco&list=PLccq-OGpg6aA',    // 4 · What did the visit mean?
-  mismatch: 'https://www.youtube.com/watch?v=rBah3iMvU9E&list=PLccq-OGpg6aA',     // 5 · Spot a mismatch, ask the doctor
-  hardMessage: 'https://www.youtube.com/watch?v=WoLfIjShO8k&list=PLccq-OGpg6aA',  // 7 · The hard message
+  mismatch: 'https://www.youtube.com/watch?v=2R0FeoOTOOA&list=PLccq-OGpg6aA',     // 5 · Spot a mismatch, ask the doctor
+  hardMessage: 'https://www.youtube.com/watch?v=CnnTLg91ecc&list=PLccq-OGpg6aA',  // 7 · The hard message
   tell: 'https://www.youtube.com/watch?v=SewVJerVJE4&list=PLccq-OGpg6aA',         // 8 · Feed caidal
   navigate: 'https://www.youtube.com/watch?v=IUGGplmdmbs&list=PLccq-OGpg6aA',     // 15 · Find your way
   todo: 'https://www.youtube.com/watch?v=f5FjOHYKk74&list=PLccq-OGpg6aA',        // 16 · One thing at a time
