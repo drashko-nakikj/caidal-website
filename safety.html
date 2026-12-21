@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safety — caidal</title>
+  <meta name="description" content="Is my health data safe? Exactly where your information goes in caidal, who can see it, and what we never do with it.">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css?v=16">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="caidal home">
+        <img class="brand-mark" src="assets/mark.png" alt="" width="46" height="27">
+        <span class="wordmark">caidal</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul id="primary-nav">
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="safety.html" class="active">Safety</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="testers.html" class="nav-cta">Join the beta</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Safety &amp; privacy</p>
+        <h1>Is my health data safe? Here's exactly where it goes.</h1>
+        <p class="lead-big">Health is personal, so here's the plain version: what stays on your phone, what leaves it, and who can see it.</p>
+      </div>
+    </section>
+
+    <!-- ── Where it goes ── -->
+    <section class="band band--wash">
+      <div class="wrap">
+        <h2>Three stops, and only three.</h2>
+        <p class="sub">When caidal answers you, this is the whole trip your information takes.</p>
+
+        <div class="flow">
+          <article class="stop stop--phone">
+            <span class="stop-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 3v13h8V5H8Zm4 14.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Z"/></svg></span>
+            <p class="stop-tag">1 · Your iPhone</p>
+            <h3>The real copy lives here.</h3>
+            <p>Everything you add is stored on your phone, behind your phone's own lock. Not in iCloud, and not on our servers.</p>
+            <span class="keeps keeps--all">Keeps everything</span>
+          </article>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+          <article class="stop stop--relay">
+            <span class="stop-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6Z"/></svg></span>
+            <p class="stop-tag">2 · caidal's server</p>
+            <h3>A guarded doorway.</h3>
+            <p>It checks the request really comes from your caidal app, passes it to OpenAI and the answer back to you, both unchanged, and stores none of it. It refuses anything that reaches for someone else's data. The only thing it counts is how much AI each tester uses, so we can pay for it.</p>
+            <span class="keeps keeps--none">Keeps no health data</span>
+          </article>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+          <article class="stop stop--ai">
+            <span class="stop-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 1 1 6 0v3H9Z"/></svg></span>
+            <p class="stop-tag">3 · OpenAI, the AI behind caidal</p>
+            <h3>A private store, yours alone.</h3>
+            <p>So caidal can answer from your own records, a copy of what you add sits in a private store at OpenAI, marked as yours. Only your account can reach it. Delete something in caidal, and it's deleted there too.</p>
+            <span class="keeps keeps--yours">Keeps a copy, until you delete it</span>
+          </article>
+        </div>
+        <p class="lock-line"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 1 1 6 0v3H9Z"/></svg>Every step is encrypted on the way (HTTPS). Nothing else gets a copy: no advertisers, no data brokers, no one.</p>
+      </div>
+    </section>
+
+    <!-- ── Straight answers ── -->
+    <section class="band">
+      <div class="wrap">
+        <h2>Straight answers.</h2>
+        <p class="sub">The questions people ask us most, answered without the fine print.</p>
+        <div class="qa">
+          <article>
+            <h3>Can anyone else see my data?</h3>
+            <p><span class="answer">No.</span> Other caidal users can't, and our server turns away any request for data that isn't yours. We don't look at it, and we never sell it.</p>
+          </article>
+          <article>
+            <h3>Is it used to train AI?</h3>
+            <p><span class="answer">No.</span> OpenAI doesn't train its models on what apps like caidal send through its API. And we never use your data for ads or marketing.</p>
+          </article>
+          <article>
+            <h3>Does OpenAI keep what I send?</h3>
+            <p>Your private store stays until you delete it. Separately, OpenAI may hold the messages caidal sends for up to 30 days to check for abuse, then deletes them.</p>
+          </article>
+          <article>
+            <h3>Can I delete everything?</h3>
+            <p><span class="answer">Yes.</span> One item, a whole person's profile, or everything at once, from Settings. caidal removes it from your phone and from OpenAI.</p>
+          </article>
+          <article>
+            <h3>What about photos, documents and recordings?</h3>
+            <p>A photo leaves your phone only when you choose to send it. A recording is sent only when you ask caidal to write it down. Hospital records come in through Apple Health, only if you connect it, and caidal never writes back.</p>
+          </article>
+          <article class="honest">
+            <h3>Is caidal HIPAA-compliant?</h3>
+            <p><span class="answer">No, and we won't pretend otherwise.</span> HIPAA covers your doctors, hospitals and insurers. caidal is an app you choose to use yourself, and we don't have a HIPAA agreement with our AI provider yet. While we're testing, share only what you're comfortable sharing.</p>
+          </article>
+          <article>
+            <h3>Is caidal giving medical advice?</h3>
+            <p><span class="answer">No.</span> caidal helps you prepare, keep track and ask good questions. It doesn't diagnose or prescribe, and it always shows what it drew on. Your doctor decides.</p>
+          </article>
+          <article>
+            <h3>Who's behind this?</h3>
+            <p>Health-informatics researchers who have spent years studying how patients make sense of their own records. <a href="about.html" class="text-link">Meet us &rarr;</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ── Video + policy ── -->
+    <section class="band band--wash">
+      <div class="wrap video-row">
+        <div>
+          <h2>Rather watch it?</h2>
+          <p class="sub sub--last">A one-minute video: where your data lives, where it goes, and what caidal will never do with it.</p>
+          <div class="policy-links">
+            <a class="link-btn" href="privacy.html">Read the full privacy policy &rarr;</a>
+            <a class="link-btn" href="mailto:drashko.nakikj@gmail.com?subject=caidal%20question">Ask us anything &rarr;</a>
+          </div>
+        </div>
+        <a class="safe-short" data-video="safe" aria-label="Watch the safety story on YouTube">
+          <img src="assets/screens/safe-short.jpg" alt="Is my health data safe? caidal's short video" width="540" height="960" loading="lazy">
+          <span class="safe-short-cap"><span class="safe-play" aria-hidden="true">&#9654;</span>Watch on YouTube</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/mark.png" alt="" width="38" height="22">
+        <span>caidal</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="safety.html">Safety</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="testers.html">Testers</a>
+      </nav>
+      <p class="disclaimer">caidal is a supportive companion, not a medical device. It does not replace professional medical care.</p>
+      <p class="copyright">© 2026 Caidal · caidal.health</p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+</body>
+</html>
