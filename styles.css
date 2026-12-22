@@ -679,7 +679,7 @@ a.safe-short[href]:focus-visible { outline: 3px solid var(--blue-deep); outline-
 .people { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .person { background: #fff; border-radius: var(--radius); padding: 28px 28px 30px; box-shadow: 0 1px 0 var(--hair), 0 10px 30px rgba(10,111,160,.06); }
 .person-head { display: flex; gap: 16px; align-items: center; margin-bottom: 18px; }
-.mono { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1.15rem; background: var(--blue); flex: none; }
+.mono { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1.15rem; background: var(--blue); flex: none; }
 .mono--alt { background: var(--ink); }
 .person h3 { font-size: 1.3rem; font-weight: 800; margin: 0; line-height: 1.2; }
 .person .role { color: var(--blue-ink); font-weight: 700; font-size: .98rem; margin: 2px 0 0; }
@@ -730,3 +730,8 @@ a.safe-short[href]:focus-visible { outline: 3px solid var(--blue-deep); outline-
 .lived-grid p { margin: 0; color: #34414A; }
 @media (max-width: 860px) { .lived-grid { grid-template-columns: 1fr; gap: 14px; } }
 @media (max-width: 560px) { .wanted { padding: 30px 24px 32px; border-radius: 20px; } .wanted-sub { font-size: 1.1rem; } }
+.mono--photo { object-fit: cover; background: var(--wash); }
+@media (max-width: 560px) {
+  .heard-row { grid-template-columns: 1fr; gap: 6px; }
+  .heard-row .became { justify-self: start; }
+}
